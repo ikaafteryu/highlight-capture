@@ -100,9 +100,6 @@ zip -r highlight-capture.skill highlight-capture -x '*.DS_Store'
 - **Verbatim is the core promise**, enforced for every recipe.
 - **Recipes load only on trigger**, so capturing stays cheap on tokens.
 
-## License
-
-[MIT](./LICENSE) — swap in your name, or change the license if you prefer.
 
 ## Contributing
 
